@@ -13,7 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# עיצוב פסטלי רגוע ונקי עם סרגל צד כהה יותר
+# עיצוב פסטלי הרמוני: תכלת, מנטה ונגיעות אפרסק עדינות
 st.markdown("""
     <style>
     /* רקע גרדיאנט תכלת-מנטה פסטלי */
@@ -26,18 +26,18 @@ st.markdown("""
         padding: 2.5rem;
         border-radius: 20px;
         box-shadow: 0 8px 24px rgba(0, 105, 92, 0.12);
-        border: 2px solid #a8e6cf;
+        border: 2px solid #ffccbc;
         margin-top: 1.5rem;
     }
-    /* עיצוב סרגל הצד - גווני תכלת-טורקיז ומנטה כהים יותר */
+    /* עיצוב סרגל הצד - דרגת ביניים רכה */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #80deea 0%, #80cbc4 100%);
-        border-right: 3px solid #26a69a;
+        background: linear-gradient(180deg, #b2ebf2 0%, #b2dfdb 100%);
+        border-right: 3px solid #ffab91;
     }
     [data-testid="stSidebar"] * {
         direction: ltr;
         text-align: left;
-        color: #00332c; /* טקסט כהה וברור לקריאה נוחה */
+        color: #004d40;
     }
     /* עיצוב כותרות */
     h1 {
@@ -46,19 +46,19 @@ st.markdown("""
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
     }
     h2, h3 {
-        color: #0277bd;
+        color: #e67e5e;
     }
     /* יישור לשמאל עבור אנגלית */
     .main p, .main div, .main label {
         direction: ltr;
         text-align: left;
     }
-    /* עיצוב תיבת העלאת הקבצים */
+    /* עיצוב תיבת העלאת הקבצים עם נגיעת אפרסק */
     .stFileUploader {
-        background-color: #f1fbf6;
+        background-color: #fff5f2;
         padding: 15px;
         border-radius: 15px;
-        border: 2px dashed #4db6ac;
+        border: 2px dashed #ff8a65;
     }
     </style>
 """, unsafe_allow_html=True)
