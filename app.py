@@ -13,26 +13,26 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# עיצוב צבעוני ושמח (ללא ורוד וסגול)
+# עיצוב פסטלי רגוע ונקי (בדיוק בסגנון אתר גידולי המוח - תכלת וירוק מנטה)
 st.markdown("""
     <style>
-    /* רקע גרדיאנט צבעוני: תכלת, צהוב עדין ומנטה */
+    /* רקע גרדיאנט תכלת-מנטה פסטלי */
     .stApp {
-        background: linear-gradient(135deg, #a8edea 0%, #fff3b0 50%, #c2f0c2 100%);
+        background: linear-gradient(135deg, #d4f1f9 0%, #d4f8e8 100%);
     }
     /* עיצוב הכרטיסייה המרכזית */
     .main .block-container {
-        background-color: rgba(255, 255, 255, 0.95);
+        background-color: rgba(255, 255, 255, 0.94);
         padding: 2.5rem;
-        border-radius: 24px;
-        box-shadow: 0 10px 30px rgba(0, 119, 182, 0.18);
-        border: 3px solid #00b4d8;
+        border-radius: 20px;
+        box-shadow: 0 8px 24px rgba(0, 105, 92, 0.12);
+        border: 2px solid #a8e6cf;
         margin-top: 1.5rem;
     }
     /* עיצוב סרגל הצד */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #90e0ef 0%, #ffef9f 100%);
-        border-right: 4px solid #ff8c42;
+        background: linear-gradient(180deg, #e0f7fa 0%, #e8f5e9 100%);
+        border-right: 2px solid #80cbc4;
     }
     [data-testid="stSidebar"] * {
         direction: ltr;
@@ -40,13 +40,12 @@ st.markdown("""
     }
     /* עיצוב כותרות */
     h1 {
-        color: #0077b6;
+        color: #00695c;
         text-align: center;
         font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-        text-shadow: 1px 1px 2px rgba(255, 140, 66, 0.2);
     }
     h2, h3 {
-        color: #e85d04;
+        color: #0277bd;
     }
     /* יישור לשמאל עבור אנגלית */
     .main p, .main div, .main label {
@@ -55,10 +54,10 @@ st.markdown("""
     }
     /* עיצוב תיבת העלאת הקבצים */
     .stFileUploader {
-        background-color: #fff8e7;
-        padding: 18px;
-        border-radius: 18px;
-        border: 3px dashed #ff8c42;
+        background-color: #f1fbf6;
+        padding: 15px;
+        border-radius: 15px;
+        border: 2px dashed #4db6ac;
     }
     </style>
 """, unsafe_allow_html=True)
@@ -94,7 +93,7 @@ with st.sidebar:
 # כותרת האתר באנגלית
 st.title("AI Fashion Classifier 👕👟")
 st.markdown(
-    "<p style='text-align: center; color: #023e8a; font-size: 18px; font-weight: 500;'>Upload an image of a clothing item (JPG / PNG) and the model will identify what it is.</p>",
+    "<p style='text-align: center; color: #004d40; font-size: 18px;'>Upload an image of a clothing item (JPG / PNG) and the model will identify what it is.</p>",
     unsafe_allow_html=True
 )
 st.divider()
