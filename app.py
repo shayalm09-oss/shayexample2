@@ -13,7 +13,7 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
-# עיצוב פסטלי רגוע ונקי (בדיוק בסגנון אתר גידולי המוח - תכלת וירוק מנטה)
+# עיצוב פסטלי רגוע ונקי עם סרגל צד כהה יותר
 st.markdown("""
     <style>
     /* רקע גרדיאנט תכלת-מנטה פסטלי */
@@ -29,14 +29,15 @@ st.markdown("""
         border: 2px solid #a8e6cf;
         margin-top: 1.5rem;
     }
-    /* עיצוב סרגל הצד */
+    /* עיצוב סרגל הצד - גווני תכלת-טורקיז ומנטה כהים יותר */
     [data-testid="stSidebar"] {
-        background: linear-gradient(180deg, #e0f7fa 0%, #e8f5e9 100%);
-        border-right: 2px solid #80cbc4;
+        background: linear-gradient(180deg, #80deea 0%, #80cbc4 100%);
+        border-right: 3px solid #26a69a;
     }
     [data-testid="stSidebar"] * {
         direction: ltr;
         text-align: left;
+        color: #00332c; /* טקסט כהה וברור לקריאה נוחה */
     }
     /* עיצוב כותרות */
     h1 {
