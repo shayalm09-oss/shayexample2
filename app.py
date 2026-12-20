@@ -100,7 +100,7 @@ st.divider()
 
 # הגדרות המודל והקישור לגוגל דרייב
 MODEL_PATH = "fashion_mnist_model.keras"
-FILE_ID = "YOUR_GOOGLE_DRIVE_FILE_ID_HERE"  # <--- החלף ב-ID של הקובץ שלך ב-Google Drive
+FILE_ID = "1tEHCPgjpEOUHqqE3h3oCeaKCWghdf-L9"
 
 @st.cache_resource
 def load_model():
